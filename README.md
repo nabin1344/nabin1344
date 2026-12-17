@@ -20,7 +20,7 @@ Interested in **health analytics, predictive modeling, spatial epidemiology, and
 
 ### Core Skills
 
-- **Programming:** Python, R, SQL
+- **Programming:** Python, SQL
 - **Data Science:** Pandas, NumPy, Scikit-learn, statistical analysis, data visualization
 - **Machine Learning:** Regression, predictive modeling, model evaluation
 - **Geospatial Analysis:** QGIS, GeoDa, spatial statistics
